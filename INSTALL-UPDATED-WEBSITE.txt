@@ -1,0 +1,32 @@
+EXTRA CARE CONTRACTORS — UPDATED WEBSITE
+
+IMPORTANT: Use this complete folder in place of your OLD EXTRA-CARE-CONTRACTORS folder.
+Do not copy only the ZIP file into your old folder.
+
+1. Close the terminal running the old website (press Ctrl+C).
+2. Extract this ZIP to your Documents folder. It will create a folder named EXTRA-CARE-CONTRACTORS.
+3. Rename or move your old EXTRA-CARE-CONTRACTORS folder first (for example, EXTRA-CARE-CONTRACTORS-BACKUP).
+4. Open the NEW extracted EXTRA-CARE-CONTRACTORS folder in VS Code.
+5. Open PowerShell in that new folder and run: node server.js
+6. Visit http://localhost:3000 and press Ctrl+F5 to force-refresh the browser.
+
+The original homepage background video file and video hero section are included.
+Homepage projects now use the three supplied photos, green fade overlays, scroll reveal, and click-to-open project details.
+Sustainability includes a four-slice illustrative pie chart and company-priority descriptions.
+The chart uses equal illustrative slices, not measured company performance data.
+
+
+HOMEPAGE UPDATE: The video is followed by only the four latest supplied photographs, in upload order. Each has a fading green overlay and READ MORE action that opens full details with green subtitles. The mobile MENU button is red.
+
+
+FINAL CORRECTIONS INCLUDED
+- Removed the three requested fact badges from the homepage hero: "Since 2013 / Building trust",
+  "Open 24 hours / Call or WhatsApp any time", and "Eastlea, Harare / 53 Market Street".
+- Kept the existing homepage hero video at the top.
+- Kept the four original homepage project photographs unchanged, in their existing order,
+  with green overlays, READ MORE prompts, and full project-detail popups.
+- Replaced the Sustainability banner photograph with the specifically approved cinematic
+  ECCO city-building image. Other Sustainability gallery photographs remain original;
+  the old fourth Sustainability gallery image was removed.
+- Kept the Sustainability priorities pie chart and the existing green subtitle styling.
+- Kept the existing 3D roof-truss assembly section below the homepage stories.
